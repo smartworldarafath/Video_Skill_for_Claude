@@ -30,13 +30,13 @@ Nothing here is AI-generated video. Every single frame is deterministically draw
 
 <table>
   <tr>
-    <td width="50%"><img src="examples/film-wall.webp" alt="The final pull-back of the Apollo 11 documentary: a US map print with Texas, Alabama, Florida, and Massachusetts filled, routes linking Huntsville, Cape Kennedy, Cambridge, and Houston, portraits of Wernher von Braun and Margaret Hamilton, Saturn V launch with a 7,600,000 lbs thrust counter, Mission Control with 1202 ALARM and GO FOR LANDING stamps, the Flight Journal transcript, and Buzz Aldrin on the Moon with counters, all on one cork wall" /></td>
-    <td width="50%"><img src="examples/film-explainer.webp" alt="An AI pipeline explainer in the light studio look: the title From Prompt to Answer over four cards, Tokenize, Embed, Attend and Predict, joined by arrows, with a 128K Context Window counter" /></td>
+    <td width="50%"><img src="examples/film-wall.webp" alt="The final pull-back of Operation Ultra: a slate investigation board centered on a period map of Europe with Poland, Germany, and the United Kingdom highlighted, routes linking Warsaw, Paris, and Bletchley Park, photos of the Enigma machine, Alan Turing, the Turing Bombe, and an Atlantic U-Boat with INTERCEPTED and CRACKED stamps, a GC&CS memo, an open Hut 8 ledger, and counters" /></td>
+    <td width="50%"><img src="examples/film-explainer.webp" alt="A blueprint-look explainer titled How GPS Pinpoints You: a 2x2 grid of schematic cards (Atomic Clocks, Radio Pulse, Trilateration, Relativity Fix) paired with a live orbital triangulation diagram, pulsing receiver lock, and altitude/precision counters" /></td>
   </tr>
 </table>
 
 <p align="center">
-  <sub><b>Left:</b> Final pull-back of <i>"Twenty Seconds"</i>, an Apollo 11 &amp; 1202 Alarm documentary rendered with <code>cinematic-film</code> from seven public-domain NASA photographs. <b>Right:</b> <i>"From Prompt to Answer"</i>, a clean <code>studio</code>-look explainer built entirely in code.</sub>
+  <sub><b>Left:</b> Final pull-back of <i>"Operation Ultra"</i> (Bletchley Park &amp; Enigma) rendered in the <code>slate</code> look with a period European map. <b>Right:</b> <i>"How GPS Pinpoints You"</i>, an engineering explainer rendered in the <code>blueprint</code> look.</sub>
 </p>
 
 ---
