@@ -21,7 +21,7 @@ Developed and maintained by **[Arafath Rahman](https://github.com/smartworldaraf
 </div>
 
 <p align="center">
-  <img src="examples/film-cold-open.webp" alt="The cold open of a code-built documentary about the first flight: the date set big on a yellow block, the camera pulls back to a map pin on the Outer Banks, then glides to the 1903 first-flight photograph pinned to a cork wall as counters roll up to 12 seconds and 120 feet." width="100%" />
+  <img src="examples/film-cold-open.webp" alt="The cold open of a code-built documentary about Apollo 11: JULY 20, 1969 set big on a yellow block, the camera pulls back to a Cape Kennedy pin on Florida, then glides to Buzz Aldrin on the Moon pinned to a cork wall as counters roll up to 238,900 miles and 20 seconds of fuel." width="100%" />
 </p>
 
 Ask your coding agent for *"a 90 second documentary about the Wright brothers"* and it writes the script, records a voiceover, fetches public-domain photographs with verified licences, and builds one continuous camera move across a single designed 4K world. Stamps slam, highlighters swipe, red strings stretch, and counters roll up on the exact word the narrator speaks — finishing with procedurally synthesised sound effects, a ducked soundtrack mix, and burned-in captions.
@@ -30,13 +30,13 @@ Nothing here is AI-generated video. Every single frame is deterministically draw
 
 <table>
   <tr>
-    <td width="50%"><img src="examples/film-wall.webp" alt="The final pull-back of the documentary: a US map print with Ohio and North Carolina filled, a route from Dayton to Kill Devil Hills, portraits, a typeset letter, Langley's failed machine with two stamps, and the first-flight photo with its counters, all on one cork wall" /></td>
-    <td width="50%"><img src="examples/film-explainer.webp" alt="The starter explainer in the light studio look: the title From Cherry to Cup over four cards, Grow, Pick, Roast and Brew, joined by arrows, with a 200 degree counter" /></td>
+    <td width="50%"><img src="examples/film-wall.webp" alt="The final pull-back of the Apollo 11 documentary: a US map print with Texas, Alabama, Florida, and Massachusetts filled, routes linking Huntsville, Cape Kennedy, Cambridge, and Houston, portraits of Wernher von Braun and Margaret Hamilton, Saturn V launch with a 7,600,000 lbs thrust counter, Mission Control with 1202 ALARM and GO FOR LANDING stamps, the Flight Journal transcript, and Buzz Aldrin on the Moon with counters, all on one cork wall" /></td>
+    <td width="50%"><img src="examples/film-explainer.webp" alt="An AI pipeline explainer in the light studio look: the title From Prompt to Answer over four cards, Tokenize, Embed, Attend and Predict, joined by arrows, with a 128K Context Window counter" /></td>
   </tr>
 </table>
 
 <p align="center">
-  <sub><b>Left:</b> Final pull-back of <i>"Twelve Seconds"</i>, the 90-second documentary shipped as the worked example (built from seven public-domain photos). <b>Right:</b> The starter explainer template that every new project begins from.</sub>
+  <sub><b>Left:</b> Final pull-back of <i>"Twenty Seconds"</i>, an Apollo 11 &amp; 1202 Alarm documentary rendered with <code>cinematic-film</code> from seven public-domain NASA photographs. <b>Right:</b> <i>"From Prompt to Answer"</i>, a clean <code>studio</code>-look explainer built entirely in code.</sub>
 </p>
 
 ---
