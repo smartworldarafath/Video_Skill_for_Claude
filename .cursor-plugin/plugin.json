@@ -1,0 +1,21 @@
+{
+  "name": "cinematic-skill",
+  "version": "1.0.1",
+  "description": "An agent skill for narrated cinematic films built entirely from code: one continuous camera over photos, documents, cards and maps, every stamp, highlight and number landing on the narrator's word. Documentaries, product launches, brand stories, explainers.",
+  "author": {
+    "name": "Arafath"
+  },
+  "homepage": "https://github.com/smartworldarafath/Video_Skill_for_Claude",
+  "repository": "https://github.com/smartworldarafath/Video_Skill_for_Claude",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "video",
+    "film",
+    "documentary",
+    "explainer",
+    "animation",
+    "motion-graphics",
+    "skia"
+  ]
+}
