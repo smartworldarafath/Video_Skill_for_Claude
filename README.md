@@ -18,6 +18,12 @@ Developed and maintained by **[Arafath Rahman](https://github.com/smartworldaraf
   <img src="https://img.shields.io/badge/Agents-Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Cursor%20%C2%B7%20Gemini%20%C2%B7%20OpenCode-6E40C9" alt="Works with Claude Code, Codex, Cursor, Gemini CLI, and OpenCode" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/smartworldarafath/Video_Skill_for_Claude/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Video_Skill_for_Claude/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
+  <a href="https://hits.sh/github.com/smartworldarafath/Video_Skill_for_Claude/"><img src="https://hits.sh/github.com/smartworldarafath/Video_Skill_for_Claude.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
+  <a href="https://github.com/smartworldarafath/Video_Skill_for_Claude/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Video_Skill_for_Claude?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
+</p>
+
 </div>
 
 <p align="center">
@@ -40,13 +46,6 @@ Nothing here is AI-generated video. Every single frame is deterministically draw
 </p>
 
 ---
-
-
-<p align="center">
-  <a href="https://github.com/smartworldarafath/Video_Skill_for_Claude/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Video_Skill_for_Claude/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
-  <a href="https://hits.sh/github.com/smartworldarafath/Video_Skill_for_Claude/"><img src="https://hits.sh/github.com/smartworldarafath/Video_Skill_for_Claude.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
-  <a href="https://github.com/smartworldarafath/Video_Skill_for_Claude/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Video_Skill_for_Claude?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
-</p>
 
 ## 🧠 How I Built This
 
